@@ -1,0 +1,5 @@
+{
+  "name": "jose/app",
+  "description": "Aplicación PHP desplegada en Railway",
+  "require": {}
+}
